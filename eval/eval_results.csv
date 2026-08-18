@@ -1,0 +1,19 @@
+case,extraction_accuracy,expected_flags,actual_flags,flags_match,field_misses,time_ms
+01_clean_no_flags,19/19 (100%),(none),(none),YES,(none),1752.0
+02_cibil_breach,19/19 (100%),1.1,1.1,YES,(none),970.3
+03_years_in_business_breach,19/19 (100%),1.2,1.2,YES,(none),1124.8
+04_written_off_breach,19/19 (100%),1.3,1.3,YES,(none),1059.4
+05_ltv_breach_commercial,19/19 (100%),2.1/2.2,2.1/2.2,YES,(none),1127.7
+06_ltv_breach_residential,19/19 (100%),2.1/2.2,2.1/2.2,YES,(none),1195.2
+07_foir_breach,19/19 (100%),3.1,3.1,YES,(none),1117.3
+08_low_balance_breach,19/19 (100%),3.2,3.2,YES,(none),1105.1
+09_cash_ratio_breach,19/19 (100%),3.3,3.3,YES,(none),1007.1
+10_bounce_breach,19/19 (100%),4.1,4.1,YES,(none),993.6
+11_overdue_breach,19/19 (100%),4.2,4.2,YES,(none),1071.2
+12_guarantor_missing_breach,19/19 (100%),5.1,5.1,YES,(none),1050.5
+13_multi_breach_combo,19/19 (100%),"1.1, 2.1/2.2, 4.1","1.1, 2.1/2.2, 4.1",YES,(none),1171.9
+14_clean_unsecured_no_collateral,19/19 (100%),(none),(none),YES,(none),987.4
+15_messy_cibil_mislabeled,18/19 (95%),2.1/2.2,2.1/2.2,YES,cibil_score: expected=730.0 got=None,879.4
+16_messy_amount_format,18/19 (95%),(none),(none),YES,loan_amount_requested: expected=2500000.0 got=None,995.4
+17_messy_guarantor_missing_line,18/19 (95%),"2.1/2.2, 5.1","2.1/2.2, 5.1",YES,guarantor_provided: expected='Yes' got=None,1069.8
+18_messy_cash_ratio_mislabeled,18/19 (95%),(none),(none),YES,cash_deposit_ratio: expected=35.0 got=None,2309.2

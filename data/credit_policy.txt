@@ -1,0 +1,39 @@
+CREDIT POLICY MANUAL - BUSINESS TERM LOANS
+
+Section 1: Minimum Eligibility Criteria
+1.1 Minimum CIBIL score for business term loans is 700. Applications with a score
+below 700 must be routed to the senior credit committee for manual review.
+1.2 Minimum years in business is 3 years for term loans above INR 10,00,000.
+1.3 Applicant must not have any loan written off in the last 24 months.
+
+Section 2: Loan-to-Value (LTV) Norms
+2.1 For commercial property collateral, maximum LTV is 65% of appraised value.
+2.2 For residential property collateral, maximum LTV is 70% of appraised value.
+2.3 Loans secured below the LTV cap may proceed to standard underwriting;
+loans breaching the cap require additional collateral or a lower loan amount.
+
+Section 3: Debt Servicing and Income Norms
+3.1 Fixed Obligation to Income Ratio (FOIR) must not exceed 55% of monthly income,
+including the proposed EMI on the new loan.
+3.2 Average monthly bank balance over the last 6 months should be at least 40%
+of the proposed monthly EMI.
+3.3 A cash deposit ratio above 30% of total credits requires additional source-of-
+funds documentation before disbursal.
+
+Section 4: Bounce and Conduct History
+4.1 More than 2 bounced transactions in the last 6 months requires escalation to
+risk operations before approval.
+4.2 Any overdue loan in the last 12 months disqualifies the applicant from
+straight-through processing; the file must go through manual underwriting.
+
+Section 5: Guarantor and Documentation Norms
+5.1 A guarantor is mandatory for loans above INR 25,00,000 where the collateral
+LTV exceeds 55%.
+5.2 Guarantor's relationship to the applicant must be documented and verified
+independently of the applicant's declaration.
+
+Section 6: Purpose and End-Use Norms
+6.1 Declared end-use of funds must match the stated loan purpose. Mismatches
+must be flagged for clarification before disbursal.
+6.2 Working capital and inventory purchase are approved end-uses for business
+term loans; speculative or personal-use purposes are not permitted.

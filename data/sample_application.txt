@@ -1,0 +1,33 @@
+LOAN APPLICATION FORM
+
+Applicant Name: Ramesh Kumar Iyer
+PAN: ABCDE1234F
+Date of Birth: 14-03-1988
+Loan Type: Business Term Loan
+Loan Amount Requested: INR 45,00,000
+Loan Purpose: Working capital expansion for retail electronics business
+
+Employment / Business Details:
+Business Name: Iyer Electronics Pvt Ltd
+Years in Business: 6
+Monthly Business Income: INR 5,80,000
+Existing EMI Obligations: INR 95,000
+
+Collateral Details:
+Collateral Type: Commercial Property
+Appraised Collateral Value: INR 62,00,000
+Property Location: Andheri East, Mumbai
+
+Credit Bureau Summary:
+CIBIL Score: 742
+Number of Existing Loans: 3
+Any Loan Overdue in Last 12 Months: No
+Any Loan Written Off: No
+
+Bank Statement Summary (Last 6 Months):
+Average Monthly Balance: INR 3,10,000
+Number of Bounced Transactions: 1
+Cash Deposits Ratio: 22%
+
+Declared Purpose of Funds: Purchase of inventory and store renovation
+Guarantor Provided: Yes - Suresh Iyer (Relationship: Brother)
